@@ -62,7 +62,7 @@ public:
 
     ~House() {
         for (int i = 0; i < numberOfRooms; ++i) {
-            delete rooms[i];
+            delete rooms[i]; 
         }
         delete[] rooms;
     }
